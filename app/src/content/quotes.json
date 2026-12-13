@@ -1,0 +1,66 @@
+[
+  {
+    "id": "hadith-bukhari-6412",
+    "kind": "hadith",
+    "theme": "time",
+    "english": "There are two blessings in which many people are at a loss: health and free time.",
+    "source": "Sahih al-Bukhari 6412",
+    "needsReview": true
+  },
+  {
+    "id": "hadith-tirmidhi-2317",
+    "kind": "hadith",
+    "theme": "heart",
+    "english": "Part of the excellence of a person's Islam is leaving what does not concern him.",
+    "source": "Jami' at-Tirmidhi 2317 · 40 Hadith an-Nawawi 12",
+    "needsReview": true
+  },
+  {
+    "id": "hadith-tirmidhi-2416",
+    "kind": "hadith",
+    "theme": "time",
+    "english": "The feet of the son of Adam will not move on the Day of Resurrection until he is asked about his life and how he spent it, and his youth and how he used it.",
+    "source": "Jami' at-Tirmidhi 2416 (abridged)",
+    "needsReview": true
+  },
+  {
+    "id": "hadith-hakim-five",
+    "kind": "hadith",
+    "theme": "time",
+    "english": "Take advantage of five before five: your youth before your old age, your health before your sickness, your wealth before your poverty, your free time before you are busy, and your life before your death.",
+    "source": "Al-Mustadrak of al-Hakim 7846",
+    "needsReview": true
+  },
+  {
+    "id": "hadith-bukhari-38",
+    "kind": "hadith",
+    "theme": "ramadan",
+    "english": "Whoever fasts Ramadan out of faith and seeking its reward, his previous sins will be forgiven.",
+    "source": "Sahih al-Bukhari 38 · Sahih Muslim 760",
+    "needsReview": true
+  },
+  {
+    "id": "hadith-bukhari-1894",
+    "kind": "hadith",
+    "theme": "ramadan",
+    "english": "Fasting is a shield.",
+    "source": "Sahih al-Bukhari 1894",
+    "needsReview": true
+  },
+  {
+    "id": "scholar-hasan-basri-days",
+    "kind": "scholar",
+    "theme": "time",
+    "english": "O son of Adam, you are nothing but a number of days. Whenever a day passes, a part of you has gone.",
+    "source": "Al-Hasan al-Basri",
+    "needsReview": true
+  },
+  {
+    "id": "scholar-ibn-qayyim-time",
+    "kind": "scholar",
+    "theme": "time",
+    "english": "Wasting time is worse than death, because wasting time cuts you off from Allah and the Hereafter, while death cuts you off from this world and its people.",
+    "source": "Ibn al-Qayyim, al-Fawa'id",
+    "needsReview": true
+  }
+]

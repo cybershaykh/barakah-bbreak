@@ -1,0 +1,4 @@
+<resources>
+  <string name="waqfah_service_label">BarakahBreak pause shield</string>
+  <string name="waqfah_service_description">BarakahBreak notices when you open one of the apps you chose and shows a short pause for reflection. It only sees which app is in front, never what is on your screen, and nothing leaves your phone.</string>
+</resources>

@@ -1,0 +1,30 @@
+{
+  "_comment": "Verse references only. Run `npm run content` in /server to fetch the Arabic (Uthmani) text and translation from the Quran Foundation API into quran.generated.json.",
+  "translation": "Saheeh International",
+  "verses": [
+    { "key": "103:1-3", "theme": "time" },
+    { "key": "23:115", "theme": "time" },
+    { "key": "59:18", "theme": "time" },
+    { "key": "94:7-8", "theme": "time" },
+    { "key": "102:1-2", "theme": "time" },
+    { "key": "21:1", "theme": "time" },
+    { "key": "57:16", "theme": "time" },
+    { "key": "6:32", "theme": "time" },
+    { "key": "29:64", "theme": "time" },
+    { "key": "87:16-17", "theme": "time" },
+    { "key": "75:36", "theme": "time" },
+    { "key": "23:3", "theme": "heart" },
+    { "key": "25:72", "theme": "heart" },
+    { "key": "24:30", "theme": "heart" },
+    { "key": "17:36", "theme": "heart" },
+    { "key": "13:28", "theme": "heart" },
+    { "key": "2:152", "theme": "heart" },
+    { "key": "33:41-42", "theme": "heart" },
+    { "key": "7:205", "theme": "heart" },
+    { "key": "50:37", "theme": "heart" },
+    { "key": "2:183", "theme": "ramadan" },
+    { "key": "2:186", "theme": "ramadan" },
+    { "key": "97:1-3", "theme": "ramadan" },
+    { "key": "2:153", "theme": "ramadan" }
+  ]
+}

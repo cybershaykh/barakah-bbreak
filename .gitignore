@@ -1,0 +1,21 @@
+﻿# Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Expo & build caches
+.expo/
+dist/
+web-build/
+.vercel/
+mockups/**/.tmp/
+mockups/*.png
+mockups/editorial/*.png
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log

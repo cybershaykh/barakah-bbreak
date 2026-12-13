@@ -1,0 +1,10 @@
+{
+  "name": "waqfah-server",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "content": "node --env-file=.env scripts/build-content.mjs",
+    "start": "node --env-file=.env src/index.mjs"
+  }
+}

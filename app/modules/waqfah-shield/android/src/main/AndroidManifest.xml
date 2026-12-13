@@ -1,0 +1,39 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+  <!-- Lets the shield bring the pause screen to the front from the background. -->
+  <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+
+  <!-- Android 11+ package visibility: needed to list the user's launchable apps. -->
+  <queries>
+    <intent>
+      <action android:name="android.intent.action.MAIN" />
+      <category android:name="android.intent.category.LAUNCHER" />
+    </intent>
+  </queries>
+
+  <application>
+    <service
+      android:name="expo.modules.waqfahshield.ShieldAccessibilityService"
+      android:exported="true"
+      android:label="@string/waqfah_service_label"
+      android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+      <intent-filter>
+        <action android:name="android.accessibilityservice.AccessibilityService" />
+      </intent-filter>
+      <meta-data
+        android:name="android.accessibilityservice"
+        android:resource="@xml/waqfah_accessibility_service" />
+    </service>
+
+    <!-- Own task so finishing it drops the user back into the app they opened. -->
+    <activity
+      android:name="expo.modules.waqfahshield.PauseActivity"
+      android:exported="false"
+      android:excludeFromRecents="true"
+      android:launchMode="singleTask"
+      android:taskAffinity="expo.modules.waqfahshield.pause"
+      android:screenOrientation="portrait"
+      android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
+      android:theme="@android:style/Theme.Material.NoActionBar" />
+  </application>
+</manifest>
